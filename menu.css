@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: 'Nunito';
+}
+
+header {
+    background: url(images/banner-3.webp) no-repeat center/cover;
+    height: 100vh;
+}
+
+nav .logo {
+    width: 20%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 7px 70px;
+    position: fixed;
+}
+
+nav img {
+    width: 90%;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: white;
+}
+
+a {
+    text-decoration: none;
+}
+.menu{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: center;
+    align-items: center;
+    column-gap: 90px;
+    padding: 50px ;
+    row-gap: 40px;
+    text-align: center;
+}
+.menu h2{
+    font-family: 'Nicotine';
+    color: white;
+    font-size: 38px;
+}
+.nav-links a:hover{
+    color: #c77bf4;
+}
+.menus{
+    height: 135px;
+}
+.menu a:hover{
+    color: grey;
+}
+
+.footerimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+
+}
+
+.footer {
+    height: 50px;
+    background: linear-gradient(to right, #c77bf4, #FF5672);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@media (max-width:576px) {
+    * {
+        font-size: 15px;
+        text-align: center;
+        margin: 0px;
+        padding: 0px;
+    }
+
+    header {
+        height: 840px;
+    }
+
+    .container h1 {
+        font-size: 35px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: rgba(0, 0, 0, 0.2);
+        position: fixed;
+    }
+    .nav-links a:hover{
+    color: #c77bf4;
+}
+    nav .logo {
+        width: 50%;
+        margin: auto;
+    }
+    .menu{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    align-items: center;
+    column-gap: 30px;
+    padding: 50px ;
+    row-gap: 40px;
+    text-align: center;
+}
+.menu h2{
+    font-family: 'Nicotine';
+    color: white;
+    font-size: 25px;
+}
+.menus{
+    height: 105px;
+}
+}

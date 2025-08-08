@@ -1,0 +1,421 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: 'Nunito';
+}
+nav .logo {
+    width: 20%;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 7px 70px;
+    position: fixed;
+    width: 100%;
+    z-index: 999; 
+}
+
+header {
+    
+    height: 100vh;
+}
+
+nav img {
+    width: 90%;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: white;
+}
+
+a {
+    text-decoration: none;
+}
+.container{
+    height: 118vh;
+}
+.words video{
+    height: 118vh;
+  min-width: 100%;
+  
+}
+.video {
+    position: relative;
+    width: 100%;
+    height: 118vh;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    z-index: 1;
+}
+
+.video .content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    height: 320px;
+    width: 1000px;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 2;
+    padding: 10px;
+    
+}
+.content h1{
+    font-size: 60px;
+    font-family: 'Nicotine';
+}
+.content h4{
+    font-family: 'Nicotine';
+    font-size: 30px;
+    margin-bottom: 65px;
+}
+.Apply{
+    height: 50px;
+    width: 190px;
+    color: white;
+    font-family: 'Nunito';
+    background-color: #FF5672;
+    border: none;
+    border-radius: 40px;
+    font-weight: 700;
+    font-size: 20px;
+}
+.content .watch{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-evenly;
+    padding: 0px 400px;
+    align-items: center;
+    cursor: pointer;
+}
+.watch p{
+    color: white;
+    font-size: 20px;
+}
+.watch .img{
+    height: 50px;
+    width: 50px;
+}
+
+.video::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Optional dark overlay for readability */
+    z-index: 1;
+}
+.Mission{
+    height: 60vh;
+    width: 700px;
+    margin: auto;
+    padding: 10vh;
+    text-align: center;
+    
+}
+.mainmission{
+    background-color: rgb(245, 245, 245);
+}
+
+.Mission h1{
+    text-align: center;
+    font-size: 30px;
+    padding: 0px 0px 30px 0px;
+
+
+}
+.Mission p{
+    text-align: center;
+    font-size: 25px;
+    font-weight: 200;
+}
+.grid{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px 100px;
+    text-align: center;
+}
+.maingrid h1{
+    padding: 30px 0px;
+    font-size: 35px;
+    text-align: center;
+}
+.maingrid{
+    height: 110vh;
+    background-color: rgb(245, 245, 245);;
+}
+.grid h4{
+    font-size: 20px;
+    font-weight: 400;
+}
+.grid p{
+    font-size: 15px;
+}
+.one img{
+    padding: 10px;
+    height: 100px;
+    width: 100px;
+}
+.one{
+    width: 300px;
+    height: 250px;
+}
+.one h4{
+    padding: 18px 0px;
+    
+}
+.apply{
+    height: 140vh;
+    text-align: center;
+    background-color: rgb(245, 245, 245);
+    
+}
+.apply h1{
+    font-size: 40px;
+    padding: 50px 0px 20px 0px;
+}
+.apply p{
+    padding-bottom: 30px;
+}
+.applyimg{
+    height: 520px;
+    background: url(images/apply-grid.png) no-repeat center/contain;
+    width: 100%;
+    background-size: contain;
+    margin-bottom: 50px;
+}
+.q h1{
+    font-size: 35px;
+    text-align: center;
+    padding-top: 50px;
+}
+.queries{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 20vh;
+    padding: 0px 200px;
+    
+}
+.qu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+.footimg{
+    height: 50px;
+    width: 50px;
+}
+.q{
+    height: 40vh;
+    background-color: rgb(245, 245, 245);
+}
+.nav-links a:hover{
+    color: #c77bf4;
+}
+.footer {
+    height: 50px;
+    background: linear-gradient(to right, #c77bf4, #FF5672);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+hr{
+    background-color: #c77bf4;
+    width: 85%;
+    height: 3px;
+    text-align: center;
+    margin: 0px 80px;
+    border: none;
+}
+.final{
+    background-color: rgb(245, 245, 245);
+}
+
+@media (max-width:576px) {
+    * {
+        font-size: 15px;
+        text-align: center;
+        margin: 0px;
+        padding: 0px;
+    }
+
+    header {
+        height: 840px;
+    }
+
+    .container h1 {
+        font-size: 35px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: rgba(0, 0, 0, 0.2);
+        position: fixed;
+    }
+    .nav-links a:hover{
+    color: #c77bf4;
+}
+
+    nav .logo {
+        width: 50%;
+        margin: auto;
+    }
+    .content h1{
+    font-size: 35px;
+    font-family: 'Nicotine';
+}
+.content h4{
+    font-family: 'Nicotine';
+    font-size: 20px;
+    margin-bottom: 65px;
+}
+.video .content{
+    width: 350px;
+}
+.content .watch{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    padding: 20px 0px;
+    width: 200px;
+    margin-left: 60px;
+    align-items: center;
+    cursor: pointer;
+}
+.Mission{
+    height: 40vh;
+    width: 400px;
+    margin: auto;
+    padding: 50px 25px;
+}
+.mainmission{
+    background-color: rgb(245, 245, 245);
+}
+
+.Mission h1{
+    font-size: 25px;
+}
+.Mission p{ 
+    font-size: 16px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-evenly;
+    align-items: center;
+    row-gap: 5px;
+    width: 400px;
+    height: 145vh;
+    padding: 1px 0px;
+    text-align: center;
+}
+.maingrid h1{
+    padding: 40px 0px 0px 0px;
+    font-size: 25px;
+    text-align: center;
+}
+.maingrid{
+    height: 170vh;
+    width: 400px;
+    background-color: rgb(245, 245, 245);
+}
+.grid h4{
+    font-size: 15px;
+    font-weight: 400;
+}
+.grid p{
+    font-size: 15px;
+}
+.one img{
+    padding: 10px;
+    height: 80px;
+    width: 80px;
+}
+.one{
+    width: 170px;
+    height: 250px;
+}
+.one h4{
+    padding: 18px 0px;
+    
+}
+.apply{
+    height: 90vh;
+    text-align: center;
+    background-color: rgb(245, 245, 245);
+    
+}
+.applyimg{
+    height: 320px;
+    background: url(images/apply-grid.png) no-repeat center/contain;
+    width: 100%;
+    background-size: contain;
+    margin-bottom: 50px;
+}
+.q h1{
+    font-size: 25px;
+    text-align: center;
+    padding-top: 50px;
+}
+.queries{
+    display: block;
+    height: 40vh;
+    padding: 30px 70px;
+    margin: 30px;
+    gap: 30px;
+}
+.qu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 0px;
+    text-align: left;
+}
+.footimg{
+    height: 35px;
+    width: 30px;
+}
+.q{
+    height: 50vh;
+    background-color: rgb(245, 245, 245);
+}
+.im{
+    height: 30px;
+    width: 30px;
+}
+hr{
+    width: 100%;
+    text-align: center;
+    margin: 0px 0px;
+    border: none;
+}
+}
